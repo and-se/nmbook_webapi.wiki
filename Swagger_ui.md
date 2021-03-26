@@ -60,7 +60,7 @@ API автоматически генерирует такую документ�
 * Нажимаем кнопку "Try it out" справа для перехода в режим отправки запросов в api.
 * Нажимаем большую синюю кнопку Execute
 * Видим ответ - мы пользователь reader и обладаем ролью reader.
-<img src="files/swagger_ui/whoami.png" width="500">
+<img src="files/swagger_ui/whoami.png" width="600">
 
 ## Ещё один запрос
 * В разделе public открываем `/public/dela`, нажимаем Try it out
