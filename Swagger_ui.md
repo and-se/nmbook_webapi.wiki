@@ -15,15 +15,15 @@ API автоматически генерирует такую документ�
     * пример json тела запроса (для POST и PUT)
     * коды http ответов и примеры возвращаемых json.
     
-<img src="files/swagger_ui/api_swagger_ui_1.png" width="500">
-<img src="files/swagger_ui/swagger_ui/swagger_ui_endpoint.png" width="500">
+<img src="files/swagger_ui/api_swagger_ui_1.png" width="600">
+<img src="files/swagger_ui/swagger_ui_endpoint.png" width="600">
 
 2. схемы использующихся в первом блоке JSON объектов (в том числе вложенных)
     * имя поля
     * признак обязательности
     * тип данных - если задан вложенный объект, то можно тут же развернуть его схему.
 
-<img src="files/swagger_ui/swagger_ui/swagger_ui_json_schema.png" width="500">
+<img src="files/swagger_ui/swagger_ui_json_schema.png" width="600">
 
 
 В дальнейшем мы сфокусируемся только на первой части.
@@ -60,7 +60,7 @@ API автоматически генерирует такую документ�
 * Нажимаем кнопку "Try it out" справа для перехода в режим отправки запросов в api.
 * Нажимаем большую синюю кнопку Execute
 * Видим ответ - мы пользователь reader и обладаем ролью reader.
-<img src="files/swagger_ui/swagger_ui/whoami.png" width="500">
+<img src="files/swagger_ui/whoami.png" width="500">
 
 ## Ещё один запрос
 * В разделе public открываем `/public/dela`, нажимаем Try it out
