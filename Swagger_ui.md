@@ -16,7 +16,9 @@ API автоматически генерирует такую документ�
     * коды http ответов и примеры возвращаемых json.
 
 ![](files/swagger_ui/api_swagger_ui_1.png)    
-<br>
+
+<hr/>
+
 ![](files/swagger_ui/swagger_ui_endpoint.png)
 
 2. схемы использующихся в первом блоке JSON объектов (в том числе вложенных)
