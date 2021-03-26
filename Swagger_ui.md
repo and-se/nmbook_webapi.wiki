@@ -14,7 +14,9 @@ API автоматически генерирует такую документ�
     * набор передаваемых параметров, их обязательность и значения по умолчанию
     * пример json тела запроса (для POST и PUT)
     * коды http ответов и примеры возвращаемых json.
-    
+
+
+![](files/swagger_ui/api_swagger_ui_1.png)    
 <img src="files/swagger_ui/api_swagger_ui_1.png" width="600">
 <img src="files/swagger_ui/swagger_ui_endpoint.png" width="600">
 
